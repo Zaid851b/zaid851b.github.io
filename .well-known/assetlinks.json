@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.zaid851b.cashmemostudio.staging",
+      "sha256_cert_fingerprints": [
+        "AE:B4:E0:5E:A4:30:F0:FC:C1:89:8A:57:B1:F2:4B:4C:AD:58:17:88:D5:CA:86:5D:4B:F0:0F:58:C0:67:D6:6F"
+      ]
+    }
+  }
+]
