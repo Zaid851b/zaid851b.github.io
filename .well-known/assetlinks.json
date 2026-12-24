@@ -10,5 +10,17 @@
         "AE:B4:E0:5E:A4:30:F0:FC:C1:89:8A:57:B1:F2:4B:4C:AD:58:17:88:D5:CA:86:5D:4B:F0:0F:58:C0:67:D6:6F"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.zaid851b.cashmemostudio",
+      "sha256_cert_fingerprints": [
+        "84:EF:9F:88:CD:29:AE:56:6B:53:86:2C:DA:CA:BC:F7:E6:94:F5:61:2A:70:A9:69:BA:8B:D1:51:AC:A8:B9:6F"
+      ]
+    }
   }
 ]
