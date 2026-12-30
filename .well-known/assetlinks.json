@@ -19,7 +19,8 @@
       "namespace": "android_app",
       "package_name": "io.github.zaid851b.cashmemostudio",
       "sha256_cert_fingerprints": [
-        "84:EF:9F:88:CD:29:AE:56:6B:53:86:2C:DA:CA:BC:F7:E6:94:F5:61:2A:70:A9:69:BA:8B:D1:51:AC:A8:B9:6F"
+        "84:EF:9F:88:CD:29:AE:56:6B:53:86:2C:DA:CA:BC:F7:E6:94:F5:61:2A:70:A9:69:BA:8B:D1:51:AC:A8:B9:6F",
+        "6F:E4:AA:03:41:AB:20:7E:60:1A:9C:92:70:85:58:F3:DF:0B:DE:29:72:55:C8:F1:C7:5A:CF:CA:C9:1C:BE:35"
       ]
     }
   }
